@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>relatorio portaria</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <h1>entrada e saida de motoristas</h1>
+    <form id="reportForm">
+        <label for="motorista">motorista:</label>
+        <input type="text" id="driver" name="motorista" >
+
+        <label for="placa">placa:</label>
+        <input type="text" id="licensePlate" name="placa" >
+
+        <label for="firma">firma:</label>
+        <input type="text" id="company" name="firma" >
+
+          <label for="nf">Nf:</label>
+        <input type="text" id="driver" name="Nf" required>
+
+        <label for="entrada">entrada:</label>
+        <input type="datetime-local" id="entryTime" name="entrada" >
+
+        <label for="saida">saida:</label>
+        <input type="datetime-local" id="exitTime" name="saida" >
+
+        <button type="submit">registrar</button>
+    </form>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
